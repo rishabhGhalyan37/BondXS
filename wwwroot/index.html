@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BondXS</title><link rel="stylesheet" href="/site.css">
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">BONDXS</p><h1>Send files directly over your local network.</h1>
+      <p class="subtle">Run this server on the receiving PC, then open its LAN address on the sending device. No cloud account or upload relay.</p></header>
+    <section class="card device-card"><p class="eyebrow">RECEIVING DEVICE</p><h2 id="receiver-name">Finding receiver…</h2><p id="receiver-id" class="subtle"></p><div id="local-code" hidden><p class="eyebrow">RECEIVER ACCESS CODE — SHARE THIS WITH THE SENDER</p><output id="pairing-code"></output><p id="lan-address" class="subtle"></p><div class="qr-layout"><img id="pairing-qr" alt="QR code to connect to this receiving PC"><div><h3>Fastest way to connect</h3><ol><li>On the sending phone or PC, scan this QR code.</li><li>It opens this exact receiver and fills the receiver code.</li><li>Check the Device ID, then tap <strong>Connect</strong>.</li></ol></div></div><p class="subtle">This code changes when the server restarts. The device ID stays the same.</p></div><p id="remote-help" class="subtle" hidden><strong>New here?</strong> Ask the receiver owner to show their QR code, or enter the receiver access code they give you. Confirm the Device ID before sending files.</p></section>
+    <section class="critical-instruction"><strong>SENDER — REQUIRED:</strong> Enter the access code shown by the PC that will <em>receive</em> your files here to establish a connection between both devices. Every receiving PC has its own code. Enter Your Displayed Code in your Pc Also to Establish a Connection</section>
+    <section class="card"><label for="code">Receiver access code</label><div class="row"><input id="code" type="password" autocomplete="off" placeholder="Code shown on the receiving PC"><button id="refresh">Connect</button></div><p id="status" aria-live="polite">Enter the receiver's code to view and send files.</p></section>
+    <section class="card"><h2>Send to this PC</h2><input id="files" type="file" multiple><button id="upload" disabled>Upload selected files</button><progress id="progress" max="100" value="0" hidden></progress></section>
+    <section class="card"><div class="row heading"><h2>Received files</h2><button id="reload" disabled>Refresh</button></div><ul id="file-list"><li>Not connected.</li></ul></section>
+    <section class="note"><strong>Manual connection:</strong> On the receiving PC, open Command Prompt, type <code>ipconfig</code>, and find the <strong>IPv4 Address</strong> under Wi‑Fi or Ethernet. On the sender, open <code>http://&lt;IPv4 Address&gt;:5077</code>. Both devices must use the same Wi‑Fi. Browsers cannot provide normal Android USB accessory transfer, so USB companion-app support remains a separate native-app feature.</section>
+  </main>
+  <script src="/site.js"></script>
+</body>
+</html>

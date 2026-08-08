@@ -1,0 +1,26 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+.vs/
+
+# Local publish and package output
+release/
+publish/
+*.msix
+*.msixbundle
+*.appx
+*.appxbundle
+
+# BondXS runtime data: received files must never be committed
+Transfers/
+
+# Local logs and user-specific settings
+*.log
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS files
+Thumbs.db
+Desktop.ini
